@@ -4,9 +4,10 @@
 export const profile = {
   name: 'Sivakumar M',
   initials: 'SM',
-  role: 'Full Stack Developer & React Native Developer',
+  role: 'Software Engineer & React Native Developer',
   roles: [
     'React Native Developer',
+    'Software Engineer',
     'Full Stack Developer',
     'Cross-Platform App Builder',
   ],
@@ -14,9 +15,9 @@ export const profile = {
   email: 'sivakumarmariappan30@gmail.com',
   phone: '+91 93607 63552',
   tagline:
-    'I build cross-platform mobile apps and scalable backend services — from TypeScript, Node.js, and Redis caching to AI-powered features and offline sync, shipped to thousands of real users.',
+    'I build cross-platform mobile apps and enterprise web platforms — from React Native, Next.js, and TypeScript to Node.js APIs, SQL/MongoDB, and AI-powered features, shipped to thousands of real users.',
   summary:
-    'Full Stack Developer with 3+ years of experience building cross-platform mobile applications and scalable backend services using React Native and Node.js. Skilled in designing secure, high-performance API endpoints, applying foundational system design principles, and shipping production-ready applications used by thousands of users. Adept at improving application efficiency and collaborating within Agile, cross-functional teams across the full development lifecycle.',
+    'Software Engineer & React Native Developer with 3+ years of experience building cross-platform mobile applications and enterprise web platforms using React Native, Next.js, React.js, TypeScript, and Node.js. Skilled in designing role-based dashboards, RESTful APIs with SQL and MongoDB, native module integrations, and performance optimization across Agile, cross-functional teams.',
   resumeFile: '/Sivakumar_M_Resume.pdf',
   portfolioUrl: 'https://sivakumar-dev.vercel.app',
   socials: [
@@ -27,9 +28,9 @@ export const profile = {
 };
 
 export const strengths = [
-  { label: 'Cross-platform mobile', detail: 'React Native, React Navigation, Native Modules, EAS Build, Expo' },
-  { label: 'API architecture', detail: 'Node.js, Express.js, TypeScript, RESTful API design, JWT & RBAC' },
-  { label: 'Database & Caching', detail: 'MongoDB schema design, Redis caching, MySQL/SQL query optimization' },
+  { label: 'Cross-platform mobile', detail: 'React Native, React Navigation, Native Modules, Reanimated, EAS Build, Expo' },
+  { label: 'Web & API architecture', detail: 'Next.js, React.js, Node.js, TypeScript, REST APIs, role-based dashboards' },
+  { label: 'Database & Caching', detail: 'SQL, MySQL, MongoDB schema design, Redis caching & offline sync' },
   { label: 'AI & Performance', detail: 'Natural-language parsing, WebView AI assistants, memoization & lazy loading' },
 ];
 
@@ -42,11 +43,12 @@ export const skillGroups = [
       'React Native',
       'React Navigation',
       'Native Modules',
+      'Reanimated',
       'EAS Build',
       'Expo',
-      'Android Development',
-      'iOS Development',
-      'Cross-Platform App Development',
+      'Push Notifications',
+      'Offline Support & Caching',
+      'Android & iOS Development',
     ],
   },
   {
@@ -54,6 +56,7 @@ export const skillGroups = [
     title: 'Frontend Development',
     accent: 'signal',
     skills: [
+      'Next.js',
       'React.js',
       'TypeScript',
       'JavaScript (ES6+)',
@@ -80,10 +83,10 @@ export const skillGroups = [
     title: 'Database Management',
     accent: 'amber',
     skills: [
+      'SQL',
+      'MySQL',
       'MongoDB',
       'Mongoose',
-      'MySQL',
-      'SQL',
       'Redis',
       'Database Schema Design',
     ],
@@ -128,21 +131,40 @@ export const skillGroups = [
 
 export const projects = [
   {
+    id: 'utility-billing',
+    companyId: 'truwave',
+    name: 'Utility Billing & Municipal Management Platform',
+    role: 'Software Engineer · Truwave Software',
+    accent: 'signal',
+    frame: 'utility',
+    description:
+      'A cloud-based enterprise platform centralizing municipal utility operations, customer management, billing, payments, and field service activities for municipal corporations and utility service providers.',
+    features: [
+      'Building responsive, reusable frontend modules with Next.js, React.js, and TypeScript including data tables, forms, and configuration screens',
+      'Developing role-based dashboards for Super Admin, System Admin, Customer Care Agents, Technicians, and Dispatchers',
+      'Implementing core billing workflows covering premises, parcels, contracts, meter installations, readings, validations, invoicing, and payments',
+      'Developing Node.js backend functionality and integrating REST APIs with SQL databases for administration, utility settings, and user access',
+      'Supporting financial and field service operations including GL batch processing, write-offs, dunning, collections, service cases, and dispatching',
+    ],
+    stack: ['Next.js', 'React.js', 'TypeScript', 'JavaScript (ES6+)', 'Node.js', 'SQL', 'REST APIs'],
+  },
+  {
     id: 'conference',
-    name: 'Conference Management System',
-    role: 'Full Stack Developer',
+    companyId: 'mitrahsoft',
+    name: 'Conference Management Mobile Application',
+    role: 'Associate Software Engineer · MitrahSoft',
     accent: 'amber',
     frame: 'event',
     description:
-      'A full-stack event management platform enabling real-time scheduling, session tracking, and participant management for large-scale conferences with thousands of attendees, backed by 20+ well-structured API endpoints.',
+      'A cross-platform React Native application enabling real-time conference scheduling, session tracking, and attendee management for large-scale events with thousands of users, backed by 20+ RESTful API endpoints.',
     features: [
-      'Built a full-stack event platform enabling real-time scheduling, session tracking, and participant management backed by 20+ API endpoints',
-      'Optimized MongoDB schemas and query patterns to improve data retrieval speed by up to 25%, with Redis caching for real-time session updates',
-      'Added Native Module-based camera access for QR check-in and offline sync, cutting attendee check-in time by ~40%',
-      'Strengthened platform security with JWT authentication and role-based access control (RBAC), reducing API errors by ~30%',
-      'Integrated real-time AI-assisted conference query resolution via WebView for attendee support',
+      'Redesigned core navigation with a dynamic, ID-based screen resolution architecture, removing hardcoded routes and making new screens configuration-driven',
+      'Integrated 20+ RESTful API endpoints with Redux state management and optimized data retrieval using MongoDB and Redis caching',
+      'Developed camera-based QR check-in via Native Modules with offline support and background sync, cutting attendee check-in time by ~40%',
+      'Implemented mobile UI/UX across home, side menu, session agenda, search, and profile modules for Android and iOS phones and tablets',
+      'Built real-time push notifications, social feed, in-app chat, and AI-assisted query resolution via WebView while stabilizing production releases',
     ],
-    stack: ['React Native', 'Node.js', 'Express.js', 'TypeScript', 'MongoDB', 'Redis', 'JWT', 'REST APIs', 'AWS'],
+    stack: ['React Native', 'TypeScript', 'Redux', 'React Navigation', 'Native Modules', 'Reanimated', 'Node.js', 'MongoDB', 'Redis', 'REST APIs'],
   },
   {
     id: 'expense',
@@ -151,32 +173,47 @@ export const projects = [
     accent: 'mint',
     frame: 'finance',
     description:
-      'An AI-powered personal finance app with natural-language expense entry, smart budgeting tools, and automated financial analytics for end users.',
+      'An AI-powered personal finance mobile app built from scratch with natural-language expense entry, voice-to-text input, receipt scanning, smart budgeting tools, and financial analytics.',
     features: [
-      'Developed natural-language expense entry allowing users to log spending conversationally, with budgeting tools and financial analytics',
-      'Implemented React Navigation for streamlined routing and improved load time by approximately 35% through memoization and lazy loading',
+      'Integrated a voice-to-text native module in a bare React Native CLI setup with manual Android and iOS permission configuration',
+      'Designed a custom animated “liquid glass” tab bar and dark glass-morphism UI using native blur effects, gradients, and Reanimated spring animations',
+      'Built natural-language expense entry, AI-powered summary cards, receipt scanning, and real-time search with filtering and highlighting',
+      'Implemented React Navigation and improved app load time by approximately 35% through memoization and lazy loading',
       'Ensured release quality with Jest unit tests and automated iOS/Android deployments via EAS Build',
-      'Extended product functionality with push notifications, digital wallet integration, and categorised transaction insights',
-      'Applied performance-focused engineering practices to keep mobile experiences fast, responsive, and reliable',
     ],
-    stack: ['React Native', 'React Navigation', 'TypeScript', 'Node.js', 'AI / NLP', 'Jest', 'EAS Build', 'Redux'],
+    stack: ['React Native CLI', 'Firebase', 'Reanimated', 'React Navigation', 'Native Modules', 'Jest', 'EAS Build', 'AI / NLP'],
   },
 ];
 
 export const experience = [
   {
+    id: 'truwave',
+    company: 'Truwave Software',
+    focus: 'Frontend Development – Utility Billing Platform',
+    title: 'Software Engineer',
+    period: 'October 2026 — Present',
+    points: [
+      'Contribute to an enterprise cloud-based Utility Billing platform for municipal corporations and utility service providers',
+      'Build responsive, reusable frontend components using Next.js, React.js, and TypeScript, including role-based dashboards, data tables, forms, and configuration modules',
+      'Develop Node.js backend functionality and integrate REST APIs with SQL databases',
+      'Implement core billing workflows including premises, parcels, contracts, meter installations, meter readings, validations, invoice generation, and payment management',
+      'Support customer care and field service workflows, including service initiation, termination, cases, and dispatching',
+    ],
+  },
+  {
     id: 'mitrahsoft',
     company: 'MitrahSoft',
     location: 'Kovilpatti',
-    title: 'Associate Software Developer',
-    period: 'October 2023 — Present',
+    focus: 'React Native Mobile Application Development',
+    title: 'Associate Software Engineer',
+    period: 'October 2023 — September 2026',
     points: [
-      'Collaborate across the full stack to design, build, and maintain cross-platform mobile applications and backend services for enterprise clients',
-      'Design and implement secure API endpoints, authentication flows, and role-based access control to safeguard user data across multiple products',
-      'Architect and optimize database schemas and caching strategies to support scalable, high-performance applications under growing user load',
-      'Apply foundational system design principles to structure modular services, integrations, and real-time data flows',
-      'Partner with Agile, cross-functional teams to plan sprints, review deliverables, and ship consistent production releases',
-      'Use AI-assisted development tools and native mobile integrations to speed up delivery while maintaining code quality',
+      'Developed and maintained React Native features for an enterprise conference and event platform used by thousands of attendees on Android and iOS',
+      'Implemented a dynamic, ID-based screen resolution system for app navigation, replacing hardcoded configuration and reducing the effort to add new screens',
+      'Integrated RESTful APIs for data synchronization, authentication, and role-based screen access on the client side',
+      'Optimized performance through memoization, lazy loading, and render-cycle profiling, improving screen load responsiveness on low-end Android devices',
+      'Debugged and resolved native module crashes, state management bugs, and cross-platform rendering defects, including tablet scaling and SVG rendering issues',
+      'Collaborated with cross-functional Agile teams to gather requirements, plan sprints, and ship production releases',
     ],
   },
 ];
@@ -190,7 +227,7 @@ export const achievements = [
   {
     stat: '~35%',
     label: 'Load time improved',
-    detail: 'Applied performance practices including memoization, lazy loading, and caching to boost mobile responsiveness.',
+    detail: 'Applied performance practices including memoization, lazy loading, caching, and custom native animations to boost mobile responsiveness.',
   },
   {
     stat: '~40%',
@@ -198,9 +235,9 @@ export const achievements = [
     detail: 'Engineered Native Module camera access for QR check-in and offline sync, drastically cutting queue times.',
   },
   {
-    stat: '3 yrs',
+    stat: '3+ yrs',
     label: 'Production experience',
-    detail: 'Full lifecycle delivery across cross-platform mobile apps and scalable backend services with Agile teams.',
+    detail: 'Full lifecycle delivery across cross-platform mobile apps, enterprise web platforms, and backend services with Agile teams.',
   },
 ];
 

@@ -15,7 +15,7 @@ export default function Projects() {
         >
           <p className="font-mono text-sm text-accent-signal">Projects</p>
           <h2 className="mt-3 text-balance font-display text-3xl font-semibold tracking-tight sm:text-4xl">
-            Two apps, two very different problems
+            Three platforms, built for real users
           </h2>
         </motion.div>
 

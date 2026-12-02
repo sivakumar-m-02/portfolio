@@ -83,12 +83,12 @@ export default function Hero() {
 
           <motion.div variants={item} className="mt-14 flex gap-10 border-t border-fg-muted/15 pt-8">
             <div>
-              <p className="font-display text-2xl font-semibold text-fg-heading">3 yrs</p>
+              <p className="font-display text-2xl font-semibold text-fg-heading">3+ yrs</p>
               <p className="mt-1 text-sm text-fg-muted">Production experience</p>
             </div>
             <div>
-              <p className="font-display text-2xl font-semibold text-fg-heading">2</p>
-              <p className="mt-1 text-sm text-fg-muted">Apps shipped to real users</p>
+              <p className="font-display text-2xl font-semibold text-fg-heading">3</p>
+              <p className="mt-1 text-sm text-fg-muted">Platforms &amp; apps shipped</p>
             </div>
             <div>
               <p className="font-display text-2xl font-semibold text-fg-heading">1000s</p>

@@ -1,11 +1,81 @@
 import { motion } from 'framer-motion';
-import { Calendar, CheckCircle2, QrCode, TrendingUp } from 'lucide-react';
+import { Activity, Calendar, CheckCircle2, FileText, Gauge, QrCode, TrendingUp } from 'lucide-react';
 import PhoneFrame from './PhoneFrame';
 
 const accentClasses = {
+  signal: { text: 'text-accent-signal', dot: 'bg-signal', tag: 'border-signal/30 text-accent-signal' },
   amber: { text: 'text-accent-amber', dot: 'bg-amber', tag: 'border-amber/30 text-accent-amber' },
   mint: { text: 'text-accent-mint', dot: 'bg-mint', tag: 'border-mint/30 text-accent-mint' },
 };
+
+function UtilityDashboard() {
+  const stats = [
+    { label: 'Active Meters', value: '14,820', icon: Gauge },
+    { label: 'Invoices Issued', value: '9,410', icon: FileText },
+  ];
+
+  const workflows = [
+    { label: 'Meter Reading Validation', status: 'Synced' },
+    { label: 'GL Batch & Collections', status: 'Active' },
+    { label: 'Field Dispatch Cases', status: '18 open' },
+  ];
+
+  return (
+    <div className="relative w-[280px] sm:w-[310px]">
+      <div className="rounded-2xl bg-gradient-to-b from-white/10 to-white/[0.02] p-[3px] shadow-glass">
+        <div className="overflow-hidden rounded-[14px] border border-white/10 bg-base-900">
+          {/* Browser chrome */}
+          <div className="flex items-center justify-between border-b border-white/10 bg-base-950/80 px-3.5 py-2.5">
+            <div className="flex items-center gap-1.5">
+              <span className="h-2 w-2 rounded-full bg-white/25" />
+              <span className="h-2 w-2 rounded-full bg-white/20" />
+              <span className="h-2 w-2 rounded-full bg-white/15" />
+            </div>
+            <span className="font-mono text-[9px] uppercase tracking-widest text-ink-500">
+              Utility Console
+            </span>
+            <Activity size={12} className="text-accent-signal" />
+          </div>
+
+          <div className="bg-gradient-to-b from-base-850 to-base-900 p-4">
+            <div className="flex items-center justify-between">
+              <p className="text-xs font-medium text-ink-100">Municipal Billing</p>
+              <span className="rounded-full border border-signal/30 px-2 py-0.5 font-mono text-[9px] text-signal-soft">
+                Super Admin
+              </span>
+            </div>
+
+            <div className="mt-3 grid grid-cols-2 gap-2.5">
+              {stats.map(({ label, value, icon: Icon }) => (
+                <div key={label} className="glass-strong rounded-xl p-2.5">
+                  <div className="flex items-center justify-between">
+                    <span className="text-[10px] text-fg-muted">{label}</span>
+                    <Icon size={12} className="text-accent-signal" />
+                  </div>
+                  <p className="mt-1 font-display text-sm font-semibold text-fg-primary">{value}</p>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-3 space-y-2">
+              {workflows.map((w) => (
+                <div
+                  key={w.label}
+                  className="glass-strong flex items-center justify-between rounded-xl px-3 py-2"
+                >
+                  <span className="truncate text-[11px] text-fg-primary">{w.label}</span>
+                  <span className="ml-2 shrink-0 font-mono text-[9px] text-accent-signal">
+                    {w.status}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
 
 function EventScreen() {
   return (
@@ -60,7 +130,7 @@ function FinanceScreen() {
 }
 
 export default function ProjectCard({ project, reverse = false }) {
-  const accent = accentClasses[project.accent];
+  const accent = accentClasses[project.accent] ?? accentClasses.signal;
   const Screen = project.frame === 'event' ? EventScreen : FinanceScreen;
 
   return (
@@ -74,9 +144,13 @@ export default function ProjectCard({ project, reverse = false }) {
       }`}
     >
       <div className="mx-auto">
-        <PhoneFrame size="small">
-          <Screen />
-        </PhoneFrame>
+        {project.frame === 'utility' ? (
+          <UtilityDashboard />
+        ) : (
+          <PhoneFrame size="small">
+            <Screen />
+          </PhoneFrame>
+        )}
       </div>
 
       <div>
